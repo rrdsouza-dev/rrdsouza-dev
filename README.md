@@ -1,29 +1,35 @@
+
 # Olá, eu sou Renato Rodrigues
 
-### Back-end Developer • Python & Go • Future AI Engineer
+### Back-end Developer • Python & Go • Aspiring AI Engineer
 
-Sou estudante de Tecnologia da Informação no curso técnico em **Desenvolvimento de Sistemas**, com foco em desenvolvimento Back-end e criação de soluções web.
+Sou estudante de Desenvolvimento de Sistemas, com foco em desenvolvimento Back-end, Engenharia de Software e construção de soluções tecnológicas.
 
-Tenho interesse em **Engenharia de Software**, arquitetura de sistemas, desenvolvimento de APIs e construção de aplicações escaláveis e bem estruturadas.
+Tenho interesse em arquitetura de sistemas, desenvolvimento de APIs e criação de aplicações escaláveis, buscando aplicar boas práticas de programação, código limpo e organização de projetos.
 
-Atualmente desenvolvo aplicações utilizando **Go (Golang)** e **Python**, buscando aplicar boas práticas de programação, código limpo e organização de projetos.
+Atualmente desenvolvo aplicações utilizando **Python e Go (Golang)**, trabalhando com APIs REST, bancos de dados relacionais, integração entre serviços e gerenciamento de recursos.
 
-Possuo conhecimentos em desenvolvimento de APIs REST, bancos de dados relacionais, deploy de aplicações e ambientes Linux. Também tenho conhecimento funcional em HTML, CSS e JavaScript para desenvolvimento de interfaces simples quando necessário.
+Também possuo conhecimentos em **TypeScript**, além de familiaridade com ambientes Linux, Docker e deploy de aplicações.
 
-Meu objetivo é aprofundar meus conhecimentos em **Python, Inteligência Artificial e Machine Learning**, com foco no desenvolvimento e treinamento de modelos de IA, criação de automações inteligentes e construção de agentes de IA capazes de resolver problemas reais para negócios.
+Tenho interesse especial em **Engenharia de Inteligência Artificial**, explorando o desenvolvimento de aplicações com LLMs, RAG, agentes de IA e integração de modelos de linguagem a sistemas de software.
+
+Meu objetivo é aprofundar meus conhecimentos em Engenharia de Software e Inteligência Artificial, construindo soluções eficientes, escaláveis e capazes de resolver problemas reais.
 
 ---
 
 # Áreas de Interesse
 
 - Back-end Development
+- Software Engineering
 - Python Development
 - Go Development
 - REST APIs
 - Software Architecture
 - Artificial Intelligence
-- Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
 - AI Agents
+- Machine Learning
 - Intelligent Automation
 - Distributed Systems
 - Scalable Applications
@@ -44,6 +50,7 @@ Meu objetivo é aprofundar meus conhecimentos em **Python, Inteligência Artific
 
 <img src="https://img.shields.io/badge/PostgreSQL-333333?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-333333?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-333333?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 <br>
 
@@ -53,12 +60,8 @@ Meu objetivo é aprofundar meus conhecimentos em **Python, Inteligência Artific
 
 <br>
 
-<img src="https://img.shields.io/badge/HTML5-333333?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-333333?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-333333?style=for-the-badge&logo=javascript&logoColor=white" />
-
-<br>
-
+<img src="https://img.shields.io/badge/TypeScript-333333?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-333333?style=for-the-badge&logo=ollama&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
@@ -70,18 +73,27 @@ Meu objetivo é aprofundar meus conhecimentos em **Python, Inteligência Artific
 - Desenvolvendo APIs REST com Python e Go
 - Estudando arquitetura de software e sistemas distribuídos
 - Aprimorando conhecimentos em bancos de dados e modelagem
-- Aprendendo desenvolvimento de aplicações com Inteligência Artificial
-- Estudando Machine Learning utilizando Python
-- Explorando automações inteligentes e agentes de IA
-- Desenvolvendo projetos para aprimorar minhas habilidades em Engenharia de Software
+- Desenvolvendo infraestrutura para gerenciamento de LLMs locais
+- Explorando aplicações com modelos de linguagem e agentes de IA
+- Estudando fundamentos de RAG, embeddings e busca semântica
+- Aprimorando conhecimentos em TypeScript
+- Desenvolvendo projetos open-source e aprofundando práticas de Engenharia de Software
+
+---
+
+# Projetos em Destaque
+
+### NeuraCore
+
+Infraestrutura em Python para gerenciamento e execução de LLMs locais, com gerenciamento de memória, filas de inferência, controle de concorrência, roteamento e recuperação de falhas.
+
+[Ver repositório](https://github.com/rrdsouza-dev/NeuraCore)
 
 ---
 
 # Objetivo
 
-Construir uma carreira como **Back-end Engineer** e futuramente atuar como **AI Engineer**, desenvolvendo sistemas inteligentes, automações e agentes de IA utilizando Python.
-
-Meu objetivo é unir Engenharia de Software e Inteligência Artificial para criar soluções escaláveis, eficientes e capazes de gerar impacto em negócios reais.
+Construir uma carreira como **Back-end Engineer** e evoluir futuramente para **AI Engineer**, unindo Engenharia de Software e Inteligência Artificial no desenvolvimento de sistemas inteligentes, aplicações com LLMs e soluções escaláveis.
 
 ---
 
@@ -89,11 +101,11 @@ Meu objetivo é unir Engenharia de Software e Inteligência Artificial para cria
 
 <div align="left">
 
-<a href="https://www.linkedin.com/in/renato-rodrigues-300791368/" target="_blank">
+<a href="https://www.linkedin.com/in/renato-rodrigues-b091a9458/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-333333?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:rennator.souza@gmail.com" target="_blank">
+<a href="mailto:rennator.delfinno@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
